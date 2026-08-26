@@ -124,6 +124,21 @@ Encrypted Application Traffic
 - The SNI revealed the requested hostname: www.youtube.com.
 - Packet analysis demonstrated that useful network metadata remains observable even when application traffic is encrypted.
 
+## 📚 What I Learned
+
+Through this investigation, I learned how to follow a network connection from the initial DNS lookup through TCP connection establishment and TLS negotiation.
+
+- I learned how to use Wireshark display filters to isolate specific types of network traffic.
+- I learned how DNS queries and responses are used to resolve domain names to IP addresses.
+- I learned how to identify the TCP three way handshake using SYN, SYN/ACK, and ACK packets.
+- I learned how to identify source and destination IP addresses and ports during a network connection.
+- I learned how HTTPS traffic uses TCP port 443 and how TLS 1.3 is negotiated.
+- I learned how the Server Name Indication (SNI) can reveal the hostname associated with a TLS connection.
+- I learned that encrypted traffic can still expose useful metadata that can assist with network investigations.
+- I gained practical experience using Wireshark to investigate and document network traffic in an authorized lab environment.
+
+This exercise improved my ability to analyze network communications and understand how packet level evidence can be used during cybersecurity investigations.
+
 ## 🎓 Skills Demonstrated
 
 - Packet capture and analysis
